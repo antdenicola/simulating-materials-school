@@ -4,12 +4,6 @@ subtitle: "HPC, Parallel Programming and Multiscale Modelling"
 toc: false
 ---
 
-<div class="logos logos-top">
-  <img src="images/logos/dicmapi.png" alt="DICMAPI" onerror="this.style.display='none'">
-  <img src="images/logos/unina.png" alt="Università degli Studi di Napoli Federico II" onerror="this.style.display='none'">
-  <img src="images/logos/cineca.png" alt="CINECA" onerror="this.style.display='none'">
-</div>
-
 ::: hero
 ![](images/school-hero.png){fig-alt="HPC cluster nodes, parallel arrows and molecular structures with a continuum field"}
 :::
