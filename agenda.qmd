@@ -1,0 +1,45 @@
+---
+title: "Agenda"
+---
+
+::: callout-note
+The agenda is provisional: times and lecturer assignments will be confirmed closer to the school.
+:::
+
+## Wednesday 10 February 2027 — HPC fundamentals
+
+| Time | Activity |
+|---|---|
+| 09:00–09:30 | Registration and opening |
+| 09:30–11:00 | **Lecture 1** — Linux and the shell for scientific computing |
+| 11:00–11:30 | *Coffee break* |
+| 11:30–13:00 | **Lecture 2** — HPC architectures: from the node to the cluster |
+| 13:00–14:00 | *Lunch break* |
+| 14:00–15:30 | **Lecture 3** — Using a cluster: access, modules, compilers, SLURM |
+| 15:30–16:00 | *Coffee break* |
+| 16:00–17:30 | **Lab 1** — Your first cluster job |
+
+## Thursday 11 February 2027 — Parallel programming
+
+| Time | Activity |
+|---|---|
+| 09:00–10:30 | **Lecture 4** — Parallelism, scalability and profiling |
+| 10:30–11:00 | *Coffee break* |
+| 11:00–13:00 | **Lecture 5** — Shared memory with OpenMP (lecture and lab) |
+| 13:00–14:00 | *Lunch break* |
+| 14:00–15:30 | **Lecture 6** — Distributed memory with MPI |
+| 15:30–16:00 | *Coffee break* |
+| 16:00–17:30 | **Lab 2** — Parallelising a compute kernel |
+
+## Friday 12 February 2027 — Multiscale modelling
+
+| Time | Activity |
+|---|---|
+| 09:00–10:30 | **Lecture 7** — High-performance molecular dynamics |
+| 10:30–11:00 | *Coffee break* |
+| 11:00–12:30 | **Lecture 8** — Coarse-grained and particle-field models |
+| 12:30–14:00 | *Lunch break* |
+| 14:00–15:30 | **Lecture 9** — Continuum modelling and parallel numerical methods |
+| 15:30–16:00 | *Coffee break* |
+| 16:00–17:00 | **Guest seminar** — From molecules to the continuum <span class="badge-tbc">to be confirmed</span> |
+| 17:00–17:30 | Closing discussion and feedback |

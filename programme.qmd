@@ -1,0 +1,85 @@
+---
+title: "Programme"
+---
+
+::: callout-note
+Titles and abstracts are a working proposal. Lecturers marked <span class="badge-tbc">to be confirmed</span> will be defined together with CINECA and the organising committee.
+:::
+
+## Day 1 — HPC fundamentals
+
+::: lezione
+### Lecture 1 — Linux and the shell for scientific computing
+<div class="meta">Wed 10 Feb, 09:30–11:00 · Lecturer <span class="badge-tbc">to be confirmed</span></div>
+Almost every HPC system is used from the command line. This lecture introduces the filesystem, permissions, essential commands, redirection and pipes, process management, text editing, remote access with SSH and basic Bash scripting, using examples from everyday work with simulation files.
+:::
+
+::: lezione
+### Lecture 2 — HPC architectures: from the node to the cluster
+<div class="meta">Wed 10 Feb, 11:30–13:00 · Lecturer <span class="badge-tbc">to be confirmed</span> (CINECA)</div>
+How a supercomputer is built: multicore CPUs, the memory hierarchy, nodes, interconnects, parallel filesystems and GPU accelerators. The lecture covers the concepts that determine real application performance and gives an overview of national and European systems.
+:::
+
+::: lezione
+### Lecture 3 — Using a cluster: access, modules, compilers, SLURM
+<div class="meta">Wed 10 Feb, 14:00–15:30 · Lecturer <span class="badge-tbc">to be confirmed</span> (CINECA)</div>
+The typical workflow on an HPC system: access and data management, the software environment through modules, compilation with optimisation, job submission and monitoring with the SLURM scheduler, choosing the resources to request, and good practices for responsible use of a cluster.
+:::
+
+::: lezione
+### Lab 1 — Your first cluster job
+<div class="meta">Wed 10 Feb, 16:00–17:30 · Guided lab</div>
+Hands-on session: logging in to the cluster, compiling a small program, writing and submitting serial and multi-task SLURM scripts, and reading the output and usage statistics.
+:::
+
+## Day 2 — Parallel programming
+
+::: lezione
+### Lecture 4 — Parallelism, scalability and profiling
+<div class="meta">Thu 11 Feb, 09:00–10:30 · Lecturer <span class="badge-tbc">to be confirmed</span></div>
+Why and how to parallelise: types of parallelism, Amdahl's law, strong and weak scaling, load balancing, communication and synchronisation. Profiling tools are introduced to understand where a program really spends its time before changing it.
+:::
+
+::: lezione
+### Lecture 5 — Shared memory with OpenMP
+<div class="meta">Thu 11 Feb, 11:00–13:00 · Lecturer <span class="badge-tbc">to be confirmed</span> (CINECA) · Lecture and lab</div>
+The thread model: parallel regions, parallel loops, shared and private variables, reductions and race conditions. The lab applies OpenMP to a loop typical of a simulation (pairwise forces, integrals, grid operations) and measures the resulting speed-up.
+:::
+
+::: lezione
+### Lecture 6 — Distributed memory with MPI
+<div class="meta">Thu 11 Feb, 14:00–15:30 · Lecturer <span class="badge-tbc">to be confirmed</span> (CINECA)</div>
+The model of communicating processes: ranks and communicators, point-to-point and collective communication, domain decomposition and halo exchange. The lecture discusses hybrid MPI+OpenMP models and gives a short introduction to GPU programming.
+:::
+
+::: lezione
+### Lab 2 — Parallelising a compute kernel
+<div class="meta">Thu 11 Feb, 16:00–17:30 · Guided lab</div>
+Participants parallelise a numerical kernel with OpenMP and MPI, measure its scalability across several nodes and discuss the bottlenecks they encounter.
+:::
+
+## Day 3 — Multiscale modelling
+
+::: lezione
+### Lecture 7 — High-performance molecular dynamics
+<div class="meta">Fri 12 Feb, 09:00–10:30 · Lecturer <span class="badge-tbc">to be confirmed</span></div>
+From the equations of motion to production codes: integration algorithms, neighbour lists, long-range interactions and domain decomposition. How to launch and scale simulations with codes such as GROMACS and LAMMPS on a cluster, and how to read their performance metrics.
+:::
+
+::: lezione
+### Lecture 8 — Coarse-grained and particle-field models
+<div class="meta">Fri 12 Feb, 11:00–12:30 · Lecturer <span class="badge-tbc">to be confirmed</span></div>
+How to extend spatial and temporal scales by reducing degrees of freedom: coarse-grained mapping, hybrid particle-field approaches and their computational implications, including the different parallelisation scheme compared with classical molecular dynamics.
+:::
+
+::: lezione
+### Lecture 9 — Continuum modelling and parallel numerical methods
+<div class="meta">Fri 12 Feb, 14:00–15:30 · Lecturer <span class="badge-tbc">to be confirmed</span></div>
+The continuum level of multiscale modelling: finite element and finite volume discretisation, parallel linear and non-linear solvers, scalability of simulations of complex fluids and soft materials, with examples of coupling to the lower scales.
+:::
+
+::: lezione
+### Guest seminar — From molecules to the continuum
+<div class="meta">Fri 12 Feb, 16:00–17:00 · Speaker <span class="badge-tbc">to be confirmed</span></div>
+A synthesis seminar on how to link the different modelling scales consistently, and on the role of high-performance computing along the way.
+:::

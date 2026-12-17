@@ -1,0 +1,34 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Simulating Materials at Scale"
+  description: "School on HPC, parallel programming and multiscale modelling — DICMAPI, 10–12 February 2027"
+  favicon: images/favicon.png
+  navbar:
+    background: "#03161a"
+    foreground: "#ffffff"
+    left:
+      - text: "The school"
+        href: index.qmd
+      - text: "Programme"
+        href: programme.qmd
+      - text: "Agenda"
+        href: agenda.qmd
+      - text: "Registration"
+        href: registration.qmd
+  page-footer:
+    center: |
+      <div class="logos">
+        <img src="images/logos/dicmapi.png" alt="DICMAPI" onerror="this.style.display='none'">
+        <img src="images/logos/unina.png" alt="Università degli Studi di Napoli Federico II" onerror="this.style.display='none'">
+        <img src="images/logos/cineca.png" alt="CINECA" onerror="this.style.display='none'">
+      </div>
+      School organised by DICMAPI, University of Naples Federico II, in collaboration with CINECA
+
+format:
+  html:
+    theme: [cosmo, custom.scss]
+    toc: true
+    lang: en

@@ -1,0 +1,22 @@
+/*-- scss:defaults --*/
+$primary: #0f7a72;
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+/*-- scss:rules --*/
+.hero img { width: 100%; border-radius: 10px; margin-bottom: 1.5rem; }
+.badge-tbc { font-size: .8em; color: #8a5a00; background: #fff1d6; border-radius: 4px; padding: 1px 6px; white-space: nowrap; }
+.lezione { border-left: 4px solid $primary; padding: .2rem 0 .2rem 1rem; margin: 1.4rem 0; }
+.lezione h3 { margin-top: 0; }
+.lezione .meta { color: #55646a; font-size: .92em; margin-bottom: .4rem; }
+#reg-form label { font-weight: 600; margin-top: .8rem; display: block; }
+#reg-form input[type=text], #reg-form input[type=email], #reg-form select, #reg-form textarea {
+  width: 100%; padding: .55rem .7rem; border: 1px solid #b8c2d1; border-radius: 6px; }
+#reg-form .check { font-weight: 400; display: flex; gap: .5rem; align-items: flex-start; }
+#reg-form button { margin-top: 1.2rem; background: $primary; color: #fff; border: 0; padding: .7rem 1.6rem; border-radius: 6px; font-size: 1rem; cursor: pointer; }
+#reg-form button:disabled { opacity: .6; }
+#form-msg { margin-top: 1rem; padding: .8rem 1rem; border-radius: 6px; display: none; }
+#form-msg.ok { display: block; background: #e3f6e8; color: #1c5b30; }
+#form-msg.err { display: block; background: #fde8e8; color: #8a1c1c; }
+.hp { position: absolute; left: -9999px; }
+.logos { display: flex; gap: 2rem; justify-content: center; align-items: center; flex-wrap: wrap; margin: .5rem 0 1rem; }
+.logos img { height: 56px; width: auto; object-fit: contain; }
+.logos-top { margin: 0 0 1.2rem; }

@@ -1,0 +1,50 @@
+---
+title: "Simulating Materials at Scale"
+subtitle: "HPC, Parallel Programming and Multiscale Modelling"
+toc: false
+---
+
+<div class="logos logos-top">
+  <img src="images/logos/dicmapi.png" alt="DICMAPI" onerror="this.style.display='none'">
+  <img src="images/logos/unina.png" alt="Università degli Studi di Napoli Federico II" onerror="this.style.display='none'">
+  <img src="images/logos/cineca.png" alt="CINECA" onerror="this.style.display='none'">
+</div>
+
+::: hero
+![](images/school-hero.png){fig-alt="HPC cluster nodes, parallel arrows and molecular structures with a continuum field"}
+:::
+
+**10–12 February 2027 · DICMAPI, University of Naples Federico II** *(room to be announced)*
+
+[Register](registration.qmd){.btn .btn-primary .btn-lg} [Programme](programme.qmd){.btn .btn-outline-primary .btn-lg}
+
+## About the school
+
+*Simulating Materials at Scale* is an intensive three-day school that introduces high-performance computing (HPC), parallel programming and multiscale modelling of materials. It is designed for researchers who need to take their simulations from a laptop to a cluster, even when starting from scratch.
+
+The school is organised in collaboration with **CINECA**, the Italian inter-university consortium that runs the country's main supercomputing infrastructures. It moves from the general to the specific:
+
+1. **Day 1 – HPC fundamentals.** Linux and the shell, cluster architecture, accessing and using an HPC system with the SLURM scheduler.
+2. **Day 2 – Parallel programming.** Parallelism and scalability, OpenMP, MPI, profiling, and an introduction to GPU computing.
+3. **Day 3 – Multiscale modelling.** Applications on a cluster: molecular dynamics, coarse-grained and particle-field models, parallel numerical methods for continuum modelling.
+
+Materials simulation is the running example, but the computing content (Linux, HPC, parallelism) is general and useful in any scientific field.
+
+## Who it is for
+
+PhD students and postdoctoral researchers of DICMAPI. No prior HPC experience is required; a basic familiarity with programming (Python, Fortran, C or similar) helps. The lab sessions are hands-on, so participants are encouraged to bring their own laptop.
+
+## Key information
+
+| | |
+|---|---|
+| **Dates** | 10–12 February 2027 (Wednesday–Friday) |
+| **Venue** | DICMAPI, University of Naples Federico II (room to be announced) |
+| **Audience** | PhD students and postdocs of DICMAPI |
+| **Format** | Lectures and guided lab sessions |
+| **In collaboration with** | CINECA |
+
+## Organisers
+
+- **Antonio De Nicola** — DICMAPI, coordination
+- **Gaetano D'Avino** — DICMAPI, scientific coordination
