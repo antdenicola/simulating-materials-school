@@ -7,8 +7,10 @@ website:
   description: "School on HPC, parallel programming and multiscale modelling — DICMAPI, 10–12 February 2027"
   favicon: images/favicon.png
   navbar:
-    background: "#03161a"
-    foreground: "#ffffff"
+    logo: images/logos/dicmapi.png
+    logo-alt: "DICMAPI"
+    background: light
+    pinned: true
     left:
       - text: "The school"
         href: index.qmd
@@ -21,7 +23,6 @@ website:
   page-footer:
     center: |
       <div class="logos">
-        <img src="images/logos/dicmapi.png" alt="DICMAPI" onerror="this.style.display='none'">
         <img src="images/logos/unina.png" alt="Università degli Studi di Napoli Federico II" onerror="this.style.display='none'">
         <img src="images/logos/cineca.png" alt="CINECA" onerror="this.style.display='none'">
       </div>
@@ -30,5 +31,7 @@ website:
 format:
   html:
     theme: [cosmo, custom.scss]
+    include-in-header: header.html
+    smooth-scroll: true
     toc: true
     lang: en
