@@ -5,7 +5,7 @@ toc: false
 ---
 
 ::: hero
-![](images/school-hero-clean.png){fig-alt="HPC cluster nodes, parallel arrows and molecular structures with a continuum field"}
+![](images/banner_B2.png){fig-alt="HPC cluster nodes, parallel arrows and molecular structures with a continuum field"}
 :::
 
 **10–12 February 2027 · DICMAPI, University of Naples Federico II** *(room to be announced)*
@@ -14,15 +14,13 @@ toc: false
 
 ## About the school
 
-*Simulating Materials at Scale* is an intensive three-day school that introduces high-performance computing (HPC), parallel programming and multiscale modelling of materials. It is designed for researchers who need to take their simulations from a laptop to a cluster, even when starting from scratch.
+# Simulating Materials at Scale
 
-The school is organised in collaboration with **CINECA**, the Italian inter-university consortium that runs the country's main supercomputing infrastructures. It moves from the general to the specific:
+*Simulating Materials at Scale* is an intensive three-day school introducing participants to high-performance computing (HPC), parallel programming, and multiscale materials modelling. It is designed primarily for PhD students looking to take their simulations beyond the capabilities of a personal computer and harness the power of high-performance computing infrastructures, regardless of their previous experience.
 
-1. **Day 1 – HPC fundamentals.** Linux and the shell, cluster architecture, accessing and using an HPC system with the SLURM scheduler.
-2. **Day 2 – Parallel programming.** Parallelism and scalability, OpenMP, MPI, profiling, and an introduction to GPU computing.
-3. **Day 3 – Multiscale modelling.** Applications on a cluster: molecular dynamics, coarse-grained and particle-field models, parallel numerical methods for continuum modelling.
+The school provides a structured learning pathway through the key stages of a computational materials research project, combining fundamental concepts, theoretical lectures, and hands-on practical sessions. Plenary lectures are complemented by practical activities that introduce participants to the principles and tools of HPC, allowing them to develop skills and workflows tailored to their own research interests.
 
-Materials simulation is the running example, but the computing content (Linux, HPC, parallelism) is general and useful in any scientific field.
+The school is promoted by the *Dipartimento di Ingegneria Chimica, dei Materiali e della Produzione Industriale* (**DICMaPI**) of the University of Naples Federico II, within the framework of the Italian Ministry of University and Research (MUR) initiative *“Dipartimenti di Eccellenza 2023–2027”*. It is organised in collaboration with **CINECA**, the Italian inter-university consortium that operates the country's leading supercomputing infrastructures.
 
 ## Who it is for
 
@@ -30,15 +28,33 @@ PhD students and postdoctoral researchers of DICMAPI. No prior HPC experience is
 
 ## Key information
 
+### Applications
+Applications are open to PhD candidates and independent young scholars holding a Master’s degree. The School will be held entirely in English.
+
+Applications must be submitted between 6 January 2027 and 31 January 2027 by completing the Form available through the School website.
+
+### Registration and credits
+Registration is free of charge. It includes the participation in all activities of the School. Registratiob is mandatory. 
+
+Not included: coffee breaks, lunches
+
+16 December 2026: Applications open.
+6 January 2027: Application deadline.
+18–21 January 2027: Winter School lectures, parallel sessions and workshops.
+
 | | |
 |---|---|
-| **Dates** | 10–12 February 2027 (Wednesday–Friday) |
-| **Venue** | DICMAPI, University of Naples Federico II (room to be announced) |
-| **Audience** | PhD students and postdocs of DICMAPI |
-| **Format** | Lectures and guided lab sessions |
-| **In collaboration with** | CINECA |
+| **Application Open** | 6 January 2027 |
+| **Application Deadline** | 31 January 2027 |
+| **Lectures** | 10–12 February 2027 |
 
-## Organisers
+## Organizing Committee
 
-- **Antonio De Nicola** — DICMAPI, coordination
-- **Gaetano D'Avino** — DICMAPI, scientific coordination
+- Antonio De Nicola  
+- Giuseppe Milano 
+- Andrea Correa
+- Stefano Guido
+
+## Contact
+
+For further information, please contact: antonio.denicola[at]unina.it

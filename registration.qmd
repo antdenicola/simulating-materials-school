@@ -2,85 +2,13 @@
 title: "Registration"
 ---
 
-Registration is reserved for PhD students and postdocs of DICMAPI. The information on experience and preferences is used to tailor the lab sessions.
+Registration is open **only to students of the University of Naples Federico II**, and requires authentication with your university account.
 
-<form id="reg-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-  <label for="name">Full name *</label>
-  <input type="text" id="name" name="name" required autocomplete="name">
+Registration is **mandatory**: it is needed to obtain an account for the hands-on sessions.
 
-  <label for="email">Institutional email *</label>
-  <input type="email" id="email" name="email" required autocomplete="email">
+To register, simply follow this link:
 
-  <label for="position">Position *</label>
-  <select id="position" name="position" required>
-    <option value="">Select…</option>
-    <option>PhD student</option>
-    <option>Postdoctoral researcher</option>
-    <option>Other (please specify in the notes)</option>
-  </select>
-
-  <label for="cycle">PhD cycle (if applicable)</label>
-  <input type="text" id="cycle" name="cycle" placeholder="e.g. XXXIX cycle, 2nd year">
-
-  <label for="group">Research group / supervisor *</label>
-  <input type="text" id="group" name="group" required>
-
-  <label for="linux">Experience with Linux and the command line *</label>
-  <select id="linux" name="linux_experience" required>
-    <option value="">Select…</option>
-    <option>None</option>
-    <option>Basic</option>
-    <option>Intermediate</option>
-    <option>Advanced</option>
-  </select>
-
-  <label for="hpc">Have you used an HPC cluster before? *</label>
-  <select id="hpc" name="hpc_experience" required>
-    <option value="">Select…</option>
-    <option>No</option>
-    <option>Yes, occasionally</option>
-    <option>Yes, regularly</option>
-  </select>
-
-  <label for="lang">Programming languages you know</label>
-  <input type="text" id="lang" name="languages" placeholder="e.g. Python, Fortran, C/C++, MATLAB">
-
-  <label for="topic">Topics of greatest interest</label>
-  <input type="text" id="topic" name="interests" placeholder="e.g. MPI, GROMACS, GPU, SLURM…">
-
-  <label class="check"><input type="checkbox" name="laptop" value="yes">
-    <span>I will bring my own laptop for the lab sessions.</span></label>
-
-  <label for="notes">Notes</label>
-  <textarea id="notes" name="notes" rows="3"></textarea>
-
-  <label class="check"><input type="checkbox" name="privacy" required>
-    <span>I agree that my data will be used only to organise the school and deleted afterwards. *</span></label>
-
-  <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
-  <input type="hidden" name="_subject" value="New registration — Simulating Materials at Scale 2027">
-
-  <button type="submit" id="submit-btn">Register</button>
-  <div id="form-msg" role="status"></div>
-</form>
-
-<script>
-document.getElementById('reg-form').addEventListener('submit', async (e) => {
-  e.preventDefault();
-  const f = e.target, btn = document.getElementById('submit-btn'), msg = document.getElementById('form-msg');
-  if (f.action.includes('YOUR_FORM_ID')) {
-    msg.className = 'err';
-    msg.textContent = 'The registration form is not yet connected to a backend. Please contact the organisers.';
-    return;
-  }
-  btn.disabled = true; msg.className = ''; msg.style.display = 'none';
-  try {
-    const r = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } });
-    if (r.ok) { f.reset(); msg.className = 'ok'; msg.textContent = 'Thank you! Your registration has been received.'; }
-    else throw new Error();
-  } catch (_) {
-    msg.className = 'err'; msg.textContent = 'Something went wrong. Please try again or contact the organisers.';
-  }
-  btn.disabled = false;
-});
-</script>
+<p class="reg-link">
+  <a class="reg-icon" href="https://forms.cloud.microsoft/e/bhjxDiGxyp?origin=lprLink" target="_blank" rel="noopener" aria-label="Open the registration form" title="Open the registration form"><i class="bi bi-pencil-square"></i></a>
+  <a href="https://forms.cloud.microsoft/e/bhjxDiGxyp?origin=lprLink" target="_blank" rel="noopener">Open the registration form</a>
+</p>

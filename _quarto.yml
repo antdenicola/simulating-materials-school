@@ -7,8 +7,7 @@ website:
   description: "School on HPC, parallel programming and multiscale modelling — DICMAPI, 10–12 February 2027"
   favicon: images/favicon.png
   navbar:
-    logo: images/logos/dicmapi.png
-    logo-alt: "DICMAPI"
+    title: '<img src="images/logos/SMaRT_logo_navbar.png" alt="Simulating Materials at Scale" class="navbar-sms">'
     background: light
     pinned: true
     left:
@@ -20,13 +19,18 @@ website:
         href: agenda.qmd
       - text: "Registration"
         href: registration.qmd
+
   page-footer:
-    center: |
+     center: |
       <div class="logos">
-        <img src="images/logos/unina.png" alt="Università degli Studi di Napoli Federico II" onerror="this.style.display='none'">
-        <img src="images/logos/cineca.png" alt="CINECA" onerror="this.style.display='none'">
+        <a href="https://www.unina.it" target="_blank" rel="noopener" aria-label="Università degli Studi di Napoli Federico II">
+          <img src="images/logos/unina.png" alt="Università degli Studi di Napoli Federico II" onerror="this.style.display='none'">
+        </a>
+        <a href="https://www.cineca.it" target="_blank" rel="noopener" aria-label="CINECA">
+          <img src="images/logos/cineca.png" alt="CINECA" onerror="this.style.display='none'">
+        </a>
       </div>
-      School organised by DICMAPI, University of Naples Federico II, in collaboration with CINECA
+      School organised by DICMAPI, University of Naples Federico II, in collaboration with CINECA.
 
 format:
   html:

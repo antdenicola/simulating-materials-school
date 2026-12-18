@@ -6,40 +6,44 @@ title: "Agenda"
 The agenda is provisional: times and lecturer assignments will be confirmed closer to the school.
 :::
 
-## Wednesday 10 February 2027 — HPC fundamentals
+## Day 1 - 10 February 2027 
 
-| Time | Activity |
-|---|---|
-| 09:00–09:30 | Registration and opening |
-| 09:30–11:00 | **Lecture 1** — Linux and the shell for scientific computing |
-| 11:00–11:30 | *Coffee break* |
-| 11:30–13:00 | **Lecture 2** — HPC architectures: from the node to the cluster |
-| 13:00–14:00 | *Lunch break* |
-| 14:00–15:30 | **Lecture 3** — Using a cluster: access, modules, compilers, SLURM |
-| 15:30–16:00 | *Coffee break* |
-| 16:00–17:30 | **Lab 1** — Your first cluster job |
+| Time | Lesson | Lecturer |
+|---|---|---|
+| 08:30–09:00 | Registration and opening | - |
+| 09:00–10:00 | **HPC 1** — Linux and the shell for scientific computing | Daniele Di Bari - CINECA |
+| 10:00–11:00 | **HPC 2** — HPC architectures: from the node to the cluster | Daniele Di Bari - CINECA |
+| 11:00–11:30 | *Coffee break* | - |
+| 11:30–12:15 | **tba ** | Prof. Andrea Correa - Dipartimento di Chimica, Federico II (Napoli)|
+| 12:15–13:00 | **tba ** | A. De Nicola | 
+| 13:00–14:00 | *Lunch break* | - | 
+| 14:00–14:45 | **tba ** | R. Pastore | 
+| 14:45–16:45 | **Using a cluster** - Practical session: access, modules, compilers, SLURM | Daniele Di Bari - CINECA |
 
-## Thursday 11 February 2027 — Parallel programming
+## Day 2 - 11 February 2027 
 
-| Time | Activity |
-|---|---|
-| 09:00–10:30 | **Lecture 4** — Parallelism, scalability and profiling |
-| 10:30–11:00 | *Coffee break* |
-| 11:00–13:00 | **Lecture 5** — Shared memory with OpenMP (lecture and lab) |
-| 13:00–14:00 | *Lunch break* |
-| 14:00–15:30 | **Lecture 6** — Distributed memory with MPI |
-| 15:30–16:00 | *Coffee break* |
-| 16:00–17:30 | **Lab 2** — Parallelising a compute kernel |
+| Time | Lesson | Lecturer |
+|---|---|---|
+| 09:00–11:00 | **Introduction to OpenMP/ACC** - The parallel programming paradigm | Antonio Constantini - CINECA |
+| 11:00–11:30 | *Coffee break* | - |
+| 11:30–12:15 | **tba ** | A. Baldanza |
+| 12:15–13:00 | **tba ** | G D'Avino | 
+| 13:00–14:30 | *Lunch break* | - | 
+| 14:00–14:45 | **tba ** | F. Villone | 
+| 14:45–16:45 | **Parallel Programming**: hands-on and practical applications | Antonio Constantini - CINECA |
 
-## Friday 12 February 2027 — Multiscale modelling
+## Day 3 - 12 February 2027
 
-| Time | Activity |
-|---|---|
-| 09:00–10:30 | **Lecture 7** — High-performance molecular dynamics |
-| 10:30–11:00 | *Coffee break* |
-| 11:00–12:30 | **Lecture 8** — Coarse-grained and particle-field models |
-| 12:30–14:00 | *Lunch break* |
-| 14:00–15:30 | **Lecture 9** — Continuum modelling and parallel numerical methods |
-| 15:30–16:00 | *Coffee break* |
-| 16:00–17:00 | **Guest seminar** — From molecules to the continuum <span class="badge-tbc">to be confirmed</span> |
-| 17:00–17:30 | Closing discussion and feedback |
+| Time | Lesson | Lecturer |
+|---|---|---|
+| 09:00–10:00 | **Using Dynamic Bonds to Enable Mechanically Recycled Polymers** | Prof. Sanat Kumar - Eng. Dep. of Columbia University (USA) |
+| 10:00–11:00 | **tba** | G. Milano |
+| 11:00–11:30 | *Coffee break* | - |
+| 11:30–12:15 | **tba ** | G. Marrucci |
+| 12:15–13:00 | **tba ** | IBM - Paris | 
+| 13:00–14:00 | *Lunch break* | - | 
+| 14:00–14:45 | **tba ** | | 
+| 14:45–15:30 | **tba ** | | 
+| 15:30–15:45 | *Coffee break* | - |
+| 15:45–16:30 | **tba** |  |
+| 16.30-17:00 | **Conclusion** | |
