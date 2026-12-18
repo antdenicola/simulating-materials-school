@@ -14,10 +14,10 @@ The agenda is provisional: times and lecturer assignments will be confirmed clos
 | 09:00–10:00 | **HPC 1** — Linux and the shell for scientific computing | Daniele Di Bari - CINECA |
 | 10:00–11:00 | **HPC 2** — HPC architectures: from the node to the cluster | Daniele Di Bari - CINECA |
 | 11:00–11:30 | *Coffee break* | - |
-| 11:30–12:15 | **tba ** | Prof. Andrea Correa - Dipartimento di Chimica, Federico II (Napoli)|
-| 12:15–13:00 | **tba ** | A. De Nicola | 
+| 11:30–12:15 | **tba ** | |
+| 12:15–13:00 | **tba ** |  | 
 | 13:00–14:00 | *Lunch break* | - | 
-| 14:00–14:45 | **tba ** | R. Pastore | 
+| 14:00–14:45 | **tba ** | | 
 | 14:45–16:45 | **Using a cluster** - Practical session: access, modules, compilers, SLURM | Daniele Di Bari - CINECA |
 
 ## Day 2 - 11 February 2027 
@@ -26,10 +26,10 @@ The agenda is provisional: times and lecturer assignments will be confirmed clos
 |---|---|---|
 | 09:00–11:00 | **Introduction to OpenMP/ACC** - The parallel programming paradigm | Antonio Constantini - CINECA |
 | 11:00–11:30 | *Coffee break* | - |
-| 11:30–12:15 | **tba ** | A. Baldanza |
-| 12:15–13:00 | **tba ** | G D'Avino | 
+| 11:30–12:15 | **tba ** |  |
+| 12:15–13:00 | **tba ** |  | 
 | 13:00–14:30 | *Lunch break* | - | 
-| 14:00–14:45 | **tba ** | F. Villone | 
+| 14:00–14:45 | **tba ** |  | 
 | 14:45–16:45 | **Parallel Programming**: hands-on and practical applications | Antonio Constantini - CINECA |
 
 ## Day 3 - 12 February 2027
@@ -37,10 +37,10 @@ The agenda is provisional: times and lecturer assignments will be confirmed clos
 | Time | Lesson | Lecturer |
 |---|---|---|
 | 09:00–10:00 | **Using Dynamic Bonds to Enable Mechanically Recycled Polymers** | Prof. Sanat Kumar - Eng. Dep. of Columbia University (USA) |
-| 10:00–11:00 | **tba** | G. Milano |
+| 10:00–11:00 | **tba** |  |
 | 11:00–11:30 | *Coffee break* | - |
-| 11:30–12:15 | **tba ** | G. Marrucci |
-| 12:15–13:00 | **tba ** | IBM - Paris | 
+| 11:30–12:15 | **tba ** |  |
+| 12:15–13:00 | **tba ** |  | 
 | 13:00–14:00 | *Lunch break* | - | 
 | 14:00–14:45 | **tba ** | | 
 | 14:45–15:30 | **tba ** | | 
