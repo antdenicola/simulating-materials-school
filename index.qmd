@@ -8,7 +8,7 @@ toc: false
 ![](images/banner_B2.png){fig-alt="HPC cluster nodes, parallel arrows and molecular structures with a continuum field"}
 :::
 
-**10–12 February 2027 · DICMAPI, University of Naples Federico II** *(room to be announced)*
+**10–12 February 2027 · DICMAPI, University of Naples Federico II** 
 
 [Register](registration.qmd){.btn .btn-primary .btn-lg} [Programme](programme.qmd){.btn .btn-outline-primary .btn-lg}
 
